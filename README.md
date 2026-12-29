@@ -10,7 +10,7 @@
 
 ## 索引条目
 
-[查看 SleepWatch 的 YAML 条目](index/plugins-v2/classisland.sleepwatch.yml) · [浏览其他插件](index/plugins-v2/)
+[查看 SleepWatch 的 YAML 条目](index/plugins-v2/sleepwatch.shirakawafm.yml) · [浏览其他插件](index/plugins-v2/)
 
 条目记录插件名称、入口程序集、版本号和适用平台。维护索引时，可以从这里核对插件元数据。
 
@@ -20,6 +20,8 @@
 
 ## 版本核对
 
-索引更新和插件发布可能有时间差。安装前请核对条目中的 `version`、`apiVersion` 和发布说明。
+当前条目对应 [1.5.3.0 正式版](https://github.com/ShirakawaFM/ClassIsland.SleepWatch/releases/tag/1.5.3.0)。这一版的插件 ID 改为 `sleepwatch.shirakawafm`，入口程序集改为 `ShirakawaFM.SleepWatch.dll`。旧版用户需要手动安装一次新版。
+
+后续更新请对照对应发布标签下的 `manifest.yml`，同时检查 `id`、`entranceAssembly`、`version` 和 `apiVersion`。同一版本附带正式版和预览版两个包，索引的 `artifactName` 应与正式版的 `apiVersion` 一致。
 
 <img src=".github/media/signature.svg" width="100%" alt="ShirakawaFM" />

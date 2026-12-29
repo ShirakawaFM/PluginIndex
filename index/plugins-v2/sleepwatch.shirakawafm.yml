@@ -1,0 +1,21 @@
+id: sleepwatch.shirakawafm
+name: SleepWatch 课堂睡意监测
+description: 按「连续静置时长」判断谁睡着了：静置进疑似、撑够才确认，主界面显示确认沉睡人数与抬头率。不认人、不联网、默认不存画面。纯娱乐向，数字仅供参考。
+entranceAssembly: "ShirakawaFM.SleepWatch.dll"
+url: https://github.com/ShirakawaFM/ClassIsland.SleepWatch
+author: ShirakawaFM / 白川方明
+version: 1.5.3.0
+apiVersion: 2.1.0.1
+supportedOSPlatforms:
+  - Windows
+
+# 以下字段用于上架插件市场（PluginIndex），本地加载插件时用不到
+repoOwner: ShirakawaFM
+repoName: ClassIsland.SleepWatch
+assetsRoot: main/
+# 包名标的是「适配哪个 ClassIsland 版本」，不是插件自己的版本 —— 所以宿主版本不变时，
+# 这里就不用跟着每次发版改。插件版本由 Release 的 tag 承载。
+# 必须写死：同一个 Release 里还有一个给 2.2 预览版用的包（apiVersion 2.1.1.1）。
+# 留空时索引生成器取「第一个 .cipx」，顺序不保证，会把 net10 的包发给正式版用户。
+artifactName: ClassIsland.SleepWatch_for_ClassIsland_2.1.0.1.cipx
+tagPattern: 1.*.*.*
